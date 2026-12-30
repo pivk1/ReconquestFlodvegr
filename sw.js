@@ -1,5 +1,5 @@
 // Service worker aplikacije Flóðvegr za igralce (nastane pri gradnji; različica sledi vsebini lupine).
-const VERSION = "a9d74ce0646bf144";
+const VERSION = "cec18c7baceba15d";
 const SHELL = ["app.css","app.js","ikona-192.png","ikona-512.png","ikona-apple.png","ikona-maskable.png","index.html","liki/list.webp","manifest.webmanifest","zemljevidi/igralski-mali.webp","zemljevidi/igralski.webp"];
 const SHELL_CACHE = 'flodvegr-lupina-' + VERSION;
 const FONTS = 'flodvegr-pisave';
